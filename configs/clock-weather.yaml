@@ -166,8 +166,6 @@ sensor:
             - lvgl.obj.update: { id: seg6, hidden: true }
             - lvgl.obj.update: { id: seg7, hidden: true }
             - lvgl.obj.update: { id: seg8, hidden: true }
-            - lvgl.obj.update: { id: button_left, clickable: false }
-            - lvgl.obj.update: { id: button_right, clickable: false }
           else:
             - lvgl.obj.update: { id: seg1, hidden: false, bg_color: !lambda 'return (x >= 1) ? lv_color_hex(0xFFFFFF) : lv_color_hex(0x333333);' }
             - lvgl.obj.update: { id: seg2, hidden: false, bg_color: !lambda 'return (x >= 2) ? lv_color_hex(0xFFFFFF) : lv_color_hex(0x333333);' }
@@ -177,8 +175,6 @@ sensor:
             - lvgl.obj.update: { id: seg6, hidden: false, bg_color: !lambda 'return (x >= 6) ? lv_color_hex(0xFFFFFF) : lv_color_hex(0x333333);' }
             - lvgl.obj.update: { id: seg7, hidden: false, bg_color: !lambda 'return (x >= 7) ? lv_color_hex(0xFFFFFF) : lv_color_hex(0x333333);' }
             - lvgl.obj.update: { id: seg8, hidden: false, bg_color: !lambda 'return (x >= 8) ? lv_color_hex(0xFFFFFF) : lv_color_hex(0x333333);' }
-            - lvgl.obj.update: { id: button_left, clickable: true }
-            - lvgl.obj.update: { id: button_left, clickable: true }
 
 # Backlight
 output:
