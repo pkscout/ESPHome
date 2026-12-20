@@ -504,7 +504,7 @@ lvgl:
             bg_color: Black
             bg_opa: 0
             border_width: 0
-            clickable: false
+            clickable: true
             on_click:
               - logger.log: "Left button pressed!"
               - homeassistant.service:
@@ -532,7 +532,7 @@ lvgl:
             bg_color: Black
             bg_opa: 0
             border_width: 0
-            clickable: false
+            clickable: true
             on_click:
               - logger.log: "Right button pressed!"
               - homeassistant.service:
